@@ -1,10 +1,8 @@
-# module name
-obj-m += helloworld.o
 
-# tell kbuild where sources really are
-helloworld-objs := ../src/helloworld.o
+obj-m += key_stroke_logger.o
 
-# output directory for module build products
+key_stroke_logger-objs := ../src/key_stroke_logger.o ../src/circular_buffer.o
+
 OBJDIR := $(PWD)/obj
 
 all:
